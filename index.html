@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Future</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Inter,Arial,sans-serif;
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+.bg{
+position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%, rgba(0,255,255,.15), transparent 30%),
+radial-gradient(circle at 80% 30%, rgba(128,0,255,.18), transparent 30%),
+radial-gradient(circle at 50% 80%, rgba(0,128,255,.15), transparent 30%),
+#050816;
+z-index:-1;
+}
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:24px 8%;
+backdrop-filter:blur(10px);
+}
+.logo{font-size:1.8rem;font-weight:700}
+.hero{
+min-height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+h1{
+font-size:clamp(3rem,8vw,6rem);
+background:linear-gradient(90deg,#00e5ff,#9d4edd,#00e5ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+p{
+max-width:700px;
+margin-top:20px;
+font-size:1.2rem;
+opacity:.85;
+line-height:1.7;
+}
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:16px 34px;
+border-radius:40px;
+text-decoration:none;
+color:white;
+border:1px solid rgba(255,255,255,.2);
+backdrop-filter:blur(10px);
+transition:.3s;
+}
+.btn:hover{transform:translateY(-4px)}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+padding:60px 8%;
+}
+.card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+border-radius:24px;
+padding:30px;
+backdrop-filter:blur(12px);
+}
+.card h3{margin-bottom:12px}
+footer{
+padding:50px;
+text-align:center;
+opacity:.7;
+}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+
+<nav>
+<div class="logo">NOVA</div>
+<div>Future Starts Here</div>
+</nav>
+
+<section class="hero">
+<h1>Build Tomorrow Today</h1>
+<p>
+A futuristic landing page designed for startups, AI products, portfolios,
+and next-generation digital experiences. Fast, responsive, and ready to deploy.
+</p>
+<a href="#" class="btn">Launch Project</a>
+</section>
+
+<section class="cards">
+<div class="card">
+<h3>⚡ Lightning Fast</h3>
+<p>Optimized structure for modern web performance.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Futuristic Design</h3>
+<p>Glassmorphism, gradients, and immersive visual effects.</p>
+</div>
+
+<div class="card">
+<h3>🌐 Ready to Publish</h3>
+<p>Upload directly to GitHub Pages, Netlify, or Vercel.</p>
+</div>
+</section>
+
+<footer>
+© 2026 NOVA Future. Crafted for the next generation.
+</footer>
+</body>
+</html>
